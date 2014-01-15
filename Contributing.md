@@ -1,4 +1,4 @@
-OpenTK is a large project, comprising roughly 1 million lines of code and documentation. Help us improve OpenTK by contributing [bug reports](https://github.com/opentk/opentk/issues), [documentation](http://www.opentk.com/doc) and code.
+OpenTK is a large project, comprising roughly 1 million lines of code and documentation. Help us improve OpenTK by contributing [bug reports](https://github.com/opentk/opentk/issues), code and [documentation](http://www.opentk.com/doc).
 
 Contributing code
 =================
