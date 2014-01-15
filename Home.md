@@ -5,3 +5,4 @@ This wiki describes technical details about the internal implementation of OpenT
 Table of contents
 =================
 - [Contributing to OpenTK](https://github.com/opentk/opentk/wiki/Contributing)
+- [Nuget Build Script](https://github.com/opentk/opentk/wiki/Nuget-Build-Script)
