@@ -2,9 +2,10 @@ OpenTK is a large project, comprising roughly 1 million lines of code and docume
 
 Contributing code
 =================
-1. Create a fork of https://github.com/opentk/opentk
-2. Implement your improvements. Use small, incremental commits with clear descriptions.
-3. Issue a Pull Request (PR) against https://github.com/opentk/opentk
+0. Install git and a C# IDE (see requirements section below)
+1. Fork the *develop* branch of https://github.com/opentk/opentk
+2. Commit your changes in small, incremental steps with clear descriptions
+3. When ready, issue a Pull Request (PR) against the develop branch of https://github.com/opentk/opentk
 
 - Do make sure that any public APIs you add are [CLS-compliant](http://msdn.microsoft.com/en-us/library/vstudio/bhc3fa7f(v=vs.100).aspx) and follow the [Library Design Guidelines](http://msdn.microsoft.com/en-us/library/vstudio/ms229042(v=vs.100).aspx). Consider filing a [bug report](https://github.com/opentk/opentk/issues) to discuss your intended changes first.
 - Do document all public APIs that you add.
