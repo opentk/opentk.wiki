@@ -14,4 +14,3 @@ Best practices
 - **Do** use Visual Studio formatting for C# code: 4 space indentation, braces on newlines.
 - **Do not** modify or remove public APIs in a way that could break existing applications.
 - **Do not** insert tab characters or change indentation of existing code. This makes PRs more difficult to review.
-- **Do not** change the framework build target from .Net 2.0 to 4.0. OpenTK will become a Portable Class Library (PCL) instead.
