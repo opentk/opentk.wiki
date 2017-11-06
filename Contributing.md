@@ -4,8 +4,9 @@ Contributing code
 =================
 1. Install git and a C# IDE (see requirements section below)
 2. Fork the _develop_ branch of https://github.com/opentk/opentk
-3. Commit your changes in small, incremental steps with clear descriptions
-4. When ready, issue a Pull Request (PR) against the _develop_ branch of https://github.com/opentk/opentk
+3. Set `BuildWithStyleCop` environment variable to `yes` before running `build.sh`/`build.cmd`
+4. Commit your changes in small, incremental steps with clear descriptions
+5. When ready, issue a Pull Request (PR) against the _develop_ branch of https://github.com/opentk/opentk
 
 Best practices
 ==============
