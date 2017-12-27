@@ -4,9 +4,10 @@ Contributing code
 =================
 1. Install git and a C# IDE (see requirements section below)
 2. Fork the _develop_ branch of https://github.com/opentk/opentk
-3. Set `BuildWithStyleCop` environment variable to `true` before running `build.sh`/`build.cmd`(currently in PR#700)
 4. Commit your changes in small, incremental steps with clear descriptions
 5. When ready, issue a Pull Request (PR) against the _develop_ branch of https://github.com/opentk/opentk
+
+You can build without running StyleCop for faster builds by setting the environment variable `BuildWithStyleCop` to `false`. This is useful for faster iteration cycles while working but ensure you run StyleCop before starting a Pull Request to save having to fix it when the CI services check your code.
 
 Best practices
 ==============
