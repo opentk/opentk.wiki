@@ -9,7 +9,7 @@ Contributing code
 
 Best practices
 ==============
-- **Do** make sure that any public APIs you add are [CLS-compliant](http://msdn.microsoft.com/en-us/library/bhc3fa7f%28v=vs.100%29.aspx) and follow the [Library Design Guidelines](http://msdn.microsoft.com/en-us/library/vstudio/ms229042%28v=vs.100%29.aspx). Consider filing a [bug report](https://github.com/opentk/opentk/issues) to discuss your intended changes first.
+- **Do** make sure that any public APIs you add follow the [Library Design Guidelines](http://msdn.microsoft.com/en-us/library/vstudio/ms229042%28v=vs.100%29.aspx). Consider filing a [bug report](https://github.com/opentk/opentk/issues) to discuss your intended changes first.
 - **Do** document all public APIs that you add.
 - **Do** use Visual Studio formatting for C# code: 4 space indentation, braces on newlines.
 - **Do not** modify or remove public APIs in a way that could break existing applications.
