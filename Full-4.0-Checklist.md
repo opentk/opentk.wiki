@@ -119,13 +119,8 @@ For this milestone, we need to determine what subsystems we want to divide the l
 * OpenTK.Compute
   * OpenTK.OpenCL
 * OpenTK.Input
-* OpenTK.NT
-  * OpenTK.Win32
-* OpenTK.Mac
-  * OpenTK.Cocoa
-* OpenTK.Linux
-  * OpenTK.X11
-* OpenTK.SDL
+* OpenTK.Windowing
+  * OpenTK.Windowing.GraphicsLibraryFramework
 * OpenTK.Bind
 * OpenTK.Rewrite
 * OpenTK.Translate
