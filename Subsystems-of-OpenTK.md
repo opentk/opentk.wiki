@@ -28,8 +28,9 @@ Much like OpenTK.OpenGL, this subsystem contains a similar layout, but for OpenG
 ##### OpenTK.Vulkan
 Much like OpenTK.OpenGL, this subsystem contains a similar layout, but for Vulkan.
 
-##### OpenTK.EGL
-This subsystem is a supporting subsystem for the native windowing system, abstracting away X11, WGL, and CGL under one common umbrella.
+##### OpenTK.Windowing
+_Current adopter:_ @daerogami
+This subsystem provides window creation utilities to the subsystems that require them (i.e. to allow interoperability between Graphics and GLFW.) This will be done through the Graphics Library Framework (GLFW.)
 
 ##### OpenTK.Compute
 _Current adopter:_ @DylanFPS dmp9biz@gmail.com
@@ -38,25 +39,6 @@ The Compute subsystem exposes OpenCL to the end user. It has never been complete
 
 ##### OpenTK.Input
 Input is a vital component of any game or graphical application, and as such OpenTK has traditionally exposed certain controls for accepting user input. They have, however, been tightly tied into the platform's windowing system, and we'd like to explore the possibility of offering an abstraction over this to decouple ourselves from the underlying platform.
-
-##### OpenTK.NT
-*Current adopter:* @FreezyLemon <email needed>
-One of the platform subsystems. This subsystem provides bindings for internal use to the Windows NT kernel.
-
-##### OpenTK.Mac
-One of the platform subsystems. This subsytem provides bindings for internal use to the Macintosh operating system.
-
-##### OpenTK.Cocoa
-Windowing is an integral part of providing graphics capabilities, and we have multiple subsystems that deal with this. For Mac devices, we have the Cocoa bindings that allow us to interact with and expose windowing capabilities to the user.
-
-##### OpenTK.Linux
-One of the platform subsystems. This subsystem provides bindings for internal use to the Linux kernel.
-
-##### OpenTK.X11
-Windowing is an integral part of providing graphics capabilities, and we have multiple subsystems that deal with this. For Linux and some Mac devices, we have the X11 bindings that allow us to interact with and expose windowing capabilities to the user.
-
-##### OpenTK.SDL
-Another windowing and input backend. We may want to drop this in favor of another external library in the future, but as it is, we have it in the code already,
 
 #### OpenTK.Bind
 This subsystem is part of a suite of supporting tools that help us work with OpenTK. The binder consumes API specifications in XML format, and generates C# source code that the rewriter later uses to create working implementations.
