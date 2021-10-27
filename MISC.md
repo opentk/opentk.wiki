@@ -1,0 +1,1 @@
+It seems like 3.0.1 is not correctly strong named. (https://github.com/mono/SkiaSharp/issues/1479)
