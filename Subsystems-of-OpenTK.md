@@ -4,7 +4,6 @@
 This is OpenTK's mathematical subsystem. Vectors, matrices, trigonometry, you name it. OpenTK.Math is the foundation for the rest of the library's mathematical operations, and is vital to the graphics and sound subsystems.
 
 ##### OpenTK.Audio
-*Current adopter:* @Nihlus <jarl.gullberg@gmail.com>
 
 The audio subsystem exposes API to play and record sound in 3D space. At present, it uses OpenAL to do so. It's one of the more decoupled subsystems, and as such, it's already been broken out of the legacy code.
 
@@ -47,8 +46,6 @@ Being an internal subsystem, it is not packaged for public use.
 
 ##### OpenTK.Rewrite
 The rewriter is one of the more arcane parts of the library, and it acts as a secondary compilation step where it manipulates the IL of the compiled assembly, creating custom optimized implementations of the methods the binder has generated. It utilizes indirect calling and some lesser-known techniques to support various forms of generics.
-
-In the future, we're looking to deprecate the rewriter altogether, and use AdvancedDLSupport to eliminate the extra compilation step and support more use cases. The library is developed by one of OpenTK's maintainers (@Nihlus), and as such we can directly influence available features in it to suit our use case.
 
 Being an internal subsystem, it is not packaged for public use.
 
