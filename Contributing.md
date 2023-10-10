@@ -1,3 +1,5 @@
+> October 2023: The information below is out of date. For now, please refer to the [`contributing.md`](https://github.com/opentk/opentk/blob/master/CONTRIBUTING.md) document in the repository for more current guidelines.
+
 OpenTK is a large project, comprising roughly 1 million lines of code and documentation. Help us improve OpenTK by contributing [bug reports](https://github.com/opentk/opentk/issues), code and [documentation](http://www.opentk.com/doc).
 
 Contributing code
